@@ -1,0 +1,11 @@
+# Los listados y resultados tienen datos de personas: no se suben.
+*.csv
+!ejemplo.csv
+*.json
+*.pdf
+*.xlsx
+
+.env
+.venv/
+__pycache__/
+.pytest_cache/
